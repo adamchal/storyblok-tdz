@@ -39,8 +39,7 @@ The cycle is: `Card.astro` imports `Richtext.astro`, which imports `StoryblokCom
 
 ## Reproduction URL
 
-<!-- After pushing to GitHub, open in StackBlitz: -->
-<!-- https://stackblitz.com/github/YOUR_USER/storyblok-tdz?startScript=build -->
+https://stackblitz.com/github/adamchal/storyblok-tdz?startScript=build
 
 ## Expected Behavior
 
