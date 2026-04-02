@@ -1,0 +1,11 @@
+---
+// Importing StoryblokComponent creates a circular dependency:
+//   Card → Richtext → StoryblokComponent → virtual:import-storyblok-components → Card
+import StoryblokComponent from "@storyblok/astro/StoryblokComponent.astro";
+
+const { blok } = Astro.props;
+---
+
+<div class="richtext">
+	{blok.nested?.map((nestedBlok: any) => <StoryblokComponent blok={nestedBlok} />)}
+</div>
